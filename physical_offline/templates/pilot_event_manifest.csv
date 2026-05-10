@@ -1,0 +1,3 @@
+clip_id,onset_sec,offset_sec,class_idx,class_name,source_id,track_idx,azimuth_deg,elevation_deg,distance_m
+fold4_room1_mix001,0.00,30.00,0,speech,0,0,-60.0,0.0,1.5
+

@@ -1,0 +1,2 @@
+clip_id,raw_audio_path,room_id,scene_type,mic_id,foa_format,foa_convention,yaw_recorded_deg,source_class,source_class_idx,source_azimuth_deg,source_distance_m,source_elevation_deg,repeat_id,overlap_flag,split,audio_subdir,metadata_subdir,group_id,notes
+fold4_room1_mix001,/abs/path/to/fold4_room1_mix001.wav,room1,single_source,ambeo_vr_mic_a,foa4ch_wav,ACN_SN3D_WXYZ,0.0,speech,0,-60.0,1.5,0.0,1,0,val,dev-train-physical,dev-train-physical,room1_speech_m60_r1,AMBEO A-format converted to FOA B-format and reordered to WXYZ if needed

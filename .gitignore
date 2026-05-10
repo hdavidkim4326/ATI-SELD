@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large experiment outputs
+results_l2/
+results_audio/
+teacher_actions/
+logs/
+analysis_outputs/
+tmux_logs/
+models_audio/
+policy_models/
+policy_eval/
+
+# Generated datasets / caches / weights
+*.pt
+*.pth
+*.h5
+*.npy
+*.npz
+*.pkl
+*.ckpt
+*.joblib
+
+# Optional local env files
+.venv/
+venv/
+env/
+

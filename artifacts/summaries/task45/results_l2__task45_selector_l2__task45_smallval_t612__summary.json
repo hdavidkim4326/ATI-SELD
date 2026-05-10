@@ -1,0 +1,29 @@
+{
+  "selector_checkpoint_path": "/home/hdavidkim/Audio/ATI_Audio_Prior/results_l2/task851_selector_models/task851_selector_smallval_dualv1distill_t612/best.pt",
+  "simulator_path": "/home/hdavidkim/Audio/ATI_Audio_Prior/results_l2/task650_simulator/task650_smallval_t612_strongabs/simulator.pt",
+  "output_dir": "/home/hdavidkim/Audio/ATI_Audio_Prior/results_l2/task45_selector_l2/task45_smallval_t612/yaw_actions",
+  "splits": [
+    "train",
+    "val"
+  ],
+  "num_files": 10,
+  "topk": 2,
+  "posterior_temperature": 1.0,
+  "current_yaw_update_mode": "expected",
+  "initial_yaw_mode": "fixed",
+  "initial_yaw_choices_deg": [
+    0.0
+  ],
+  "avg_top1_prob": 0.478430777821648,
+  "avg_entropy_norm": 0.7160171111606509,
+  "avg_top1_margin": 0.20221919982732459,
+  "avg_expected_abs_yaw_deg": 62.864469253076464,
+  "proposal_action_histogram_deg": {
+    "60": 1395,
+    "90": 1275
+  },
+  "file_split_histogram": {
+    "train": 2,
+    "val": 8
+  }
+}

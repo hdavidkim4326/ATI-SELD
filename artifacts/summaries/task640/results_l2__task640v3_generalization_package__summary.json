@@ -1,0 +1,83 @@
+{
+  "experiment": "task640v3 smoke-to-smallval generalization check",
+  "purpose": "verify whether task640v3 hold revival from smoke generalizes to small-val without changing the design",
+  "task640v3_smoke": {
+    "line": "task640v3_smoke",
+    "subset": "smoke",
+    "induced_seld": 0.8276865831804476,
+    "hold_ratio": 0.8809523809523809,
+    "switch_rate": 0.17064846416382254,
+    "final_absolute_yaw_sequence_mae": 33.68683274558022,
+    "action_accuracy": 0.12585034013605442,
+    "pairwise_ordering_accuracy": 0.5775141965618156,
+    "hold_near_best_pairwise_ordering_accuracy": 0.5947184982717978,
+    "hold_vs_bad_ordering_accuracy": 1.0,
+    "hold_near_best_hold_chosen_ratio": 0.8730964467005076,
+    "hold_would_win_without_switch_cost_ratio": 0.8775510204081632,
+    "hold_would_win_after_target_shaping_ratio": 0.07142857142857142,
+    "gap_to_lag_prev_teacher": -0.002457372556724291,
+    "gap_to_task636": -0.01738028983919293
+  },
+  "task640v3_smallval": {
+    "line": "task640v3_smallval",
+    "subset": "smallval8",
+    "induced_seld": 0.6985832549793174,
+    "hold_ratio": 0.8666666666666667,
+    "switch_rate": 0.20099143758449753,
+    "final_absolute_yaw_sequence_mae": 69.76027750139042,
+    "action_accuracy": 0.09954954954954955,
+    "pairwise_ordering_accuracy": 0.5541743730910397,
+    "hold_near_best_pairwise_ordering_accuracy": 0.5799910685302156,
+    "hold_vs_bad_ordering_accuracy": 0.9966908797417272,
+    "hold_near_best_hold_chosen_ratio": 0.8548695098663271,
+    "hold_would_win_without_switch_cost_ratio": 0.8612612612612612,
+    "hold_would_win_after_target_shaping_ratio": 0.08873873873873873,
+    "gap_to_lag_prev_teacher": 0.02545050731570786,
+    "gap_to_task636": 0.013830559669230857
+  },
+  "task640v2_both_smallval_reval": {
+    "line": "task640v2_both_smallval",
+    "subset": "smallval8",
+    "induced_seld": 0.670436989429221,
+    "hold_ratio": 0.0,
+    "switch_rate": 0.21045515998197387,
+    "final_absolute_yaw_sequence_mae": 63.24411229251935,
+    "action_accuracy": 0.1581081081081081,
+    "pairwise_ordering_accuracy": 0.550940331356998,
+    "hold_near_best_pairwise_ordering_accuracy": 0.5843931034351595,
+    "hold_vs_bad_ordering_accuracy": 0.8624691358024692,
+    "hold_near_best_hold_chosen_ratio": 0.0,
+    "hold_would_win_without_switch_cost_ratio": 0.0,
+    "hold_would_win_after_target_shaping_ratio": 0.1382882882882883,
+    "gap_to_lag_prev_teacher": -0.002695758234388501,
+    "gap_to_task636": -0.014315705880865504
+  },
+  "references": {
+    "task636_smallval_seld": 0.6847526953100865,
+    "lag_prev_teacher_smallval_seld": 0.6731327476636095,
+    "always_hold_smallval_seld": 0.738191029940748
+  },
+  "generalization_verdict": {
+    "holds_really_revived": true,
+    "beats_task640v2_both_smallval": false,
+    "beats_task636_smallval": false,
+    "beats_lag_prev_teacher_smallval": false,
+    "overall": "failed_generalization"
+  },
+  "interpretation": {
+    "main_point": "task640v3 successfully revives hold, but on small-val it over-selects hold and loses the SELD gains that task640v2_both had.",
+    "evidence": [
+      "smoke: hold_ratio=0.88095, SELD=0.82769, beats lag_prev_teacher by -0.00246",
+      "small-val: hold_ratio=0.86667, SELD=0.69858, loses to task640v2_both (0.67044), task636 (0.68475), and lag_prev_teacher (0.67313)",
+      "small-val raw hold win ratio remains very high at 0.86126, so the failure is not that hold disappeared; the failure is that hold is now too dominant in the score space",
+      "task640v2_both small-val had raw hold win ratio 0.0 and hold_ratio 0.0, but still better SELD, so task640v3 crossed from under-hold to over-hold"
+    ],
+    "why_user_idea_only_is_not_enough": "The hold-aware objective can absolutely raise hold, but without calibration it can overshoot. The new metrics show this clearly."
+  },
+  "artifacts": {
+    "task640v3_smoke_summary": "/home/hdavidkim/Audio/ATI_Audio_Prior/policy_eval/task640v3_task640v3_smoke_t612/summary.json",
+    "task640v3_smallval_summary": "/home/hdavidkim/Audio/ATI_Audio_Prior/policy_eval/task640v3_task640v3_smallval_t612/summary.json",
+    "task640v2_both_smallval_reval_summary": "/home/hdavidkim/Audio/ATI_Audio_Prior/policy_eval/task640v2_both_both_smallval_t612_reval/summary.json",
+    "comparison_csv": "/home/hdavidkim/Audio/ATI_Audio_Prior/results_l2/task640v3_generalization_package/generalization_compare.csv"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tag": "task636_smalltrain2_smallval8",
+  "train_file_ids": [
+    "fold3_room21_mix001",
+    "fold3_room21_mix002"
+  ],
+  "val_file_ids": [
+    "fold4_room10_mix001",
+    "fold4_room10_mix002",
+    "fold4_room10_mix003",
+    "fold4_room10_mix004",
+    "fold4_room10_mix005",
+    "fold4_room10_mix006",
+    "fold4_room10_mix007",
+    "fold4_room10_mix008"
+  ],
+  "all_file_ids": [
+    "fold3_room21_mix001",
+    "fold3_room21_mix002",
+    "fold4_room10_mix001",
+    "fold4_room10_mix002",
+    "fold4_room10_mix003",
+    "fold4_room10_mix004",
+    "fold4_room10_mix005",
+    "fold4_room10_mix006",
+    "fold4_room10_mix007",
+    "fold4_room10_mix008"
+  ]
+}

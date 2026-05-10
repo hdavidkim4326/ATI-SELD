@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Physical FOA Event Manifest",
+  "type": "object",
+  "required": [
+    "clip_id",
+    "onset_sec",
+    "offset_sec",
+    "class_idx",
+    "source_id",
+    "azimuth_deg",
+    "elevation_deg",
+    "distance_m"
+  ],
+  "properties": {
+    "clip_id": { "type": "string" },
+    "onset_sec": { "type": "number" },
+    "offset_sec": { "type": "number" },
+    "class_idx": { "type": "integer" },
+    "class_name": { "type": "string" },
+    "source_id": { "type": "integer" },
+    "track_idx": { "type": "integer" },
+    "azimuth_deg": {
+      "type": "number",
+      "description": "Sensor-relative azimuth in the recorded clip frame"
+    },
+    "elevation_deg": { "type": "number" },
+    "distance_m": { "type": "number" }
+  }
+}
+

@@ -1,0 +1,13 @@
+{
+  "tag": "smoke",
+  "train_file_ids": [
+    "fold3_room21_mix001"
+  ],
+  "val_file_ids": [
+    "fold4_room23_mix001"
+  ],
+  "all_file_ids": [
+    "fold3_room21_mix001",
+    "fold4_room23_mix001"
+  ]
+}

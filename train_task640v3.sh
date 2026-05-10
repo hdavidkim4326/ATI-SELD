@@ -1,0 +1,117 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+trap 'echo "[ERROR] line ${LINENO}: ${BASH_COMMAND}" >&2' ERR
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+RUN_MODE="${RUN_MODE:-smoke}"
+TEACHER_TASK_ID="${TEACHER_TASK_ID:-612}"
+VARIANT_TAG="task640v3"
+JOB_ID="${JOB_ID:-task640v3_smoke_t${TEACHER_TASK_ID}}"
+RUN_DATASET="${RUN_DATASET:-0}"
+RUN_EVAL="${RUN_EVAL:-1}"
+OUTPUT_DIR="${OUTPUT_DIR:-policy_models}"
+DATASET_PATH="${DATASET_PATH:-/tmp/task640_smoke.pt}"
+DEVICE_ARG="${DEVICE_ARG:-auto}"
+MAX_EPOCHS="${MAX_EPOCHS:-3}"
+PATIENCE="${PATIENCE:-1}"
+BATCH_SIZE="${BATCH_SIZE:-16}"
+HIDDEN_DIM="${HIDDEN_DIM:-128}"
+LR="${LR:-0.001}"
+WEIGHT_DECAY="${WEIGHT_DECAY:-0.0001}"
+DROPOUT="${DROPOUT:-0.1}"
+UTILITY_TEMPERATURE="${UTILITY_TEMPERATURE:-0.25}"
+SELECTION_METRIC="${SELECTION_METRIC:-induced_seld}"
+SELECTION_SUBSET_MANIFEST="${SELECTION_SUBSET_MANIFEST:-policy_datasets/subsets/task63_smoke_subset.json}"
+SELECTION_EVALUATOR_TASK_ID="${SELECTION_EVALUATOR_TASK_ID:-${TEACHER_TASK_ID}}"
+SELECTION_EVALUATOR_JOB_ID="${SELECTION_EVALUATOR_JOB_ID:-oracle${SELECTION_EVALUATOR_TASK_ID}}"
+SWITCH_COST_EVAL="${SWITCH_COST_EVAL:-0.001}"
+SWITCH_COSTS="${SWITCH_COSTS:-0.0,0.001,0.005}"
+RANKING_WEIGHT="${RANKING_WEIGHT:-0.4}"
+RANKING_MARGIN="${RANKING_MARGIN:-0.02}"
+HOLD_BAD_GAP="${HOLD_BAD_GAP:-0.02}"
+BAD_GAP="${BAD_GAP:-0.02}"
+TIE_WEIGHT="${TIE_WEIGHT:-0.6}"
+TIE_MARGIN="${TIE_MARGIN:-0.03}"
+HOLD_NEAR_BEST_WEIGHT="${HOLD_NEAR_BEST_WEIGHT:-3.0}"
+TARGET_GAMMA_HOLD="${TARGET_GAMMA_HOLD:-0.6}"
+TARGET_TEMPLATE_TOP1="${TARGET_TEMPLATE_TOP1:-0.45}"
+TARGET_TEMPLATE_HOLD="${TARGET_TEMPLATE_HOLD:-0.35}"
+TASK634_REF_SUMMARY="${TASK634_REF_SUMMARY:-}"
+TASK635_REF_SUMMARY="${TASK635_REF_SUMMARY:-}"
+TASK636_REF_SUMMARY="${TASK636_REF_SUMMARY:-}"
+TASK639V3_REF_SUMMARY="${TASK639V3_REF_SUMMARY:-}"
+
+if [[ "$RUN_DATASET" == "1" ]]; then
+  RUN_MODE="$RUN_MODE" \
+  TEACHER_TASK_ID="$TEACHER_TASK_ID" \
+  OUTPUT_PATH="$DATASET_PATH" \
+  OVERWRITE=1 \
+  TASK640_UTILITY_DEVICE_ARG="$DEVICE_ARG" \
+  TASK640_EVALUATOR_JOB_ID="$SELECTION_EVALUATOR_JOB_ID" \
+  bash run_task640_build_dataset.sh
+fi
+
+mkdir -p logs
+TS="$(date '+%Y%m%d_%H%M%S')"
+LOG_FILE="logs/${VARIANT_TAG}_${JOB_ID}_${TS}.log"
+exec > >(tee -a "$LOG_FILE") 2>&1
+
+echo "=== $(date '+%F %T') ${VARIANT_TAG} Train 시작 ==="
+echo "JOB_ID=${JOB_ID} DATASET_PATH=${DATASET_PATH}"
+
+CMD=(
+  conda run -n seld python train_task640.py
+  --dataset-path "$DATASET_PATH"
+  --job-id "$JOB_ID"
+  --variant-tag "$VARIANT_TAG"
+  --objective task640v3
+  --teacher-task-id "$TEACHER_TASK_ID"
+  --output-dir "$OUTPUT_DIR"
+  --device "$DEVICE_ARG"
+  --batch-size "$BATCH_SIZE"
+  --max-epochs "$MAX_EPOCHS"
+  --patience "$PATIENCE"
+  --lr "$LR"
+  --weight-decay "$WEIGHT_DECAY"
+  --dropout "$DROPOUT"
+  --hidden-dim "$HIDDEN_DIM"
+  --utility-temperature "$UTILITY_TEMPERATURE"
+  --selection-metric "$SELECTION_METRIC"
+  --selection-subset-manifest "$SELECTION_SUBSET_MANIFEST"
+  --selection-evaluator-task-id "$SELECTION_EVALUATOR_TASK_ID"
+  --selection-evaluator-job-id "$SELECTION_EVALUATOR_JOB_ID"
+  --switch-cost-eval "$SWITCH_COST_EVAL"
+  --switch-cost-sweep "$SWITCH_COSTS"
+  --ranking-weight "$RANKING_WEIGHT"
+  --ranking-margin "$RANKING_MARGIN"
+  --hold-bad-gap "$HOLD_BAD_GAP"
+  --bad-gap "$BAD_GAP"
+  --tie-weight "$TIE_WEIGHT"
+  --tie-margin "$TIE_MARGIN"
+  --hold-near-best-weight "$HOLD_NEAR_BEST_WEIGHT"
+  --target-gamma-hold "$TARGET_GAMMA_HOLD"
+  --target-template-top1 "$TARGET_TEMPLATE_TOP1"
+  --target-template-hold "$TARGET_TEMPLATE_HOLD"
+)
+"${CMD[@]}"
+
+if [[ "$RUN_EVAL" == "1" ]]; then
+  RUN_MODE="$RUN_MODE" \
+  TEACHER_TASK_ID="$TEACHER_TASK_ID" \
+  JOB_ID="$JOB_ID" \
+  VARIANT_TAG="$VARIANT_TAG" \
+  DATASET_PATH="$DATASET_PATH" \
+  CHECKPOINT_PATH="$OUTPUT_DIR/${VARIANT_TAG}_${JOB_ID}/best.pt" \
+  DEVICE_ARG="$DEVICE_ARG" \
+  SUBSET_MANIFEST="$SELECTION_SUBSET_MANIFEST" \
+  SWITCH_COST="$SWITCH_COST_EVAL" \
+  SWITCH_COSTS="$SWITCH_COSTS" \
+  FORCE_REBUILD=1 \
+  TASK634_REF_SUMMARY="$TASK634_REF_SUMMARY" \
+  TASK635_REF_SUMMARY="$TASK635_REF_SUMMARY" \
+  TASK636_REF_SUMMARY="$TASK636_REF_SUMMARY" \
+  TASK639V3_REF_SUMMARY="$TASK639V3_REF_SUMMARY" \
+  bash run_task640v3_eval.sh
+fi

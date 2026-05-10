@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Physical FOA Clip Manifest",
+  "type": "object",
+  "required": [
+    "clip_id",
+    "raw_audio_path",
+    "room_id",
+    "scene_type",
+    "mic_id",
+    "foa_format",
+    "yaw_recorded_deg",
+    "repeat_id"
+  ],
+  "properties": {
+    "clip_id": {
+      "type": "string",
+      "description": "DCASE-style file id, e.g. fold4_room1_mix001"
+    },
+    "raw_audio_path": {
+      "type": "string",
+      "description": "Absolute or experiment-relative path to the 4ch FOA wav file"
+    },
+    "room_id": { "type": "string" },
+    "scene_type": { "type": "string" },
+    "mic_id": { "type": "string" },
+    "foa_format": { "type": "string" },
+    "foa_convention": { "type": "string" },
+    "yaw_recorded_deg": { "type": "number" },
+    "source_class": { "type": "string" },
+    "source_class_idx": { "type": "integer" },
+    "source_azimuth_deg": { "type": "number" },
+    "source_distance_m": { "type": "number" },
+    "source_elevation_deg": { "type": "number" },
+    "repeat_id": { "type": "integer" },
+    "overlap_flag": { "type": "integer" },
+    "split": { "type": "string" },
+    "audio_subdir": { "type": "string" },
+    "metadata_subdir": { "type": "string" },
+    "group_id": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}
+
