@@ -1,7 +1,7 @@
 # Task640v2 Validation Package
 
 - 목적: Task640v2 objective ablation + hold-aware ranking validation using fixed task640 all-prev-yaw dataset and richer FOA patch state.
-- 핵심 가설: ordering / hold-near-best 구조가 병목이며, top1 CE 제거 + hold-aware ranking 조합이 가장 유효할 수 있다.
+- 핵심 가설: ordering / hold-near-best 구조가 병목이며, top1 CE 제거 + hold-aware ranking 조합이 가장 유효할 수 있습니다.
 - teacher smoke top1-top2 margin mean: 0.008185
 - teacher smoke hold_near_best_ratio: 0.580175
 - teacher small-val top1-top2 margin mean: 0.003940
@@ -23,11 +23,11 @@
 | task640v2_no_top1ce | 0.847151 | +0.002084 | +0.004729 | +0.017007 | 0.5669 | 0.6271 | 0.4712 | 0.0000 | 0.5324 | 78.04 |
 | task640v2_hold_ranking | 0.895045 | +0.049978 | +0.052624 | +0.064901 | 0.6061 | 0.6998 | 0.7573 | 0.0000 | 0.6894 | 75.05 |
 
-## Ordering Metrics Interpretation
+## Ordering Metrics 해석
 
-- `task640v2_hold_ranking`은 ordering 지표는 가장 높았지만 induced SELD는 크게 악화됐다. ranking-only pressure는 과도했다.
-- `task640v2_no_top1ce`는 base보다 ordering은 일부 좋아졌지만 induced SELD는 나빠졌다. top1 CE 제거만으로는 부족했다.
-- `task640v2_both`는 base 대비 hold-vs-bad ordering과 hold-near-best ordering success를 크게 끌어올리면서 induced SELD도 가장 좋았다.
+- `task640v2_hold_ranking`은 ordering 지표는 가장 높았지만 induced SELD는 크게 악화됐습니다. ranking-only pressure는 과도했습니다.
+- `task640v2_no_top1ce`는 base보다 ordering은 일부 좋아졌지만 induced SELD는 나빠졌습니다. top1 CE 제거만으로는 부족했습니다.
+- `task640v2_both`는 base 대비 hold-vs-bad ordering과 hold-near-best ordering success를 크게 끌어올리면서 induced SELD도 가장 좋았습니다.
 
 ## Hold-Near-Best Subset
 
@@ -52,7 +52,7 @@
 - hold-aware ranking이 hold를 실제로 살렸는가?: 아니오
 - hold-aware ranking이 ordering을 개선했는가?: 예
 
-## Recommendation
+## 추천
 
 - 현재 best objective: `task640v2_both`
 - full run: 이번 단계에서는 금지

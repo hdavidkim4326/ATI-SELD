@@ -1,0 +1,69 @@
+{
+  "task907_sed_gate": [
+    {
+      "job_id": "task907_430_sed_holdout_take1",
+      "holdout_take": "1",
+      "train_takes": "2,3,4",
+      "best_epoch": 4,
+      "macro_active_f1": 0.8714708426091876,
+      "accuracy": 0.9046098886481967,
+      "background_f1": 0.9265302496372413,
+      "male_f1": 0.8074534161490683,
+      "male_precision": 0.7889822595704948,
+      "male_recall": 0.8268101761252447,
+      "bell_f1": 0.871655776106522,
+      "bell_precision": 0.8420676512625059,
+      "bell_recall": 0.9033989266547406,
+      "knock_f1": 0.9353033355719722,
+      "knock_precision": 0.9012079378774805,
+      "knock_recall": 0.9720800372266171,
+      "model": "physical_seld_results_runs_909/430_yaw_augmented_sed_gate/task907_430_sed_holdout_take1/model.pt"
+    },
+    {
+      "job_id": "task907_430_sed_holdout_take2",
+      "holdout_take": "2",
+      "train_takes": "1,3,4",
+      "best_epoch": 52,
+      "macro_active_f1": 0.9030998555535995,
+      "accuracy": 0.9280775075987842,
+      "background_f1": 0.9440520171420127,
+      "male_f1": 0.8388965096784027,
+      "male_precision": 0.8168596022558623,
+      "male_recall": 0.8621553884711779,
+      "bell_f1": 0.923827392120075,
+      "bell_precision": 0.8909529553679132,
+      "bell_recall": 0.9592207792207792,
+      "knock_f1": 0.9465756648623206,
+      "knock_precision": 0.9672919672919673,
+      "knock_recall": 0.9267281105990783,
+      "model": "physical_seld_results_runs_909/430_yaw_augmented_sed_gate/task907_430_sed_holdout_take2/model.pt"
+    },
+    {
+      "job_id": "task907_430_sed_holdout_take3",
+      "holdout_take": "3",
+      "train_takes": "1,2,4",
+      "best_epoch": 5,
+      "macro_active_f1": 0.9096435114486495,
+      "accuracy": 0.9284913965586234,
+      "background_f1": 0.9436089035240478,
+      "male_f1": 0.8347371478361894,
+      "male_precision": 0.76071995764955,
+      "male_recall": 0.9247104247104247,
+      "bell_f1": 0.932108078452887,
+      "bell_precision": 0.9046858359957402,
+      "bell_recall": 0.9612446958981612,
+      "knock_f1": 0.9620853080568721,
+      "knock_precision": 0.9419953596287703,
+      "knock_recall": 0.9830508474576272,
+      "model": "physical_seld_results_runs_909/430_yaw_augmented_sed_gate/task907_430_sed_holdout_take3/model.pt"
+    }
+  ],
+  "aggregate": {
+    "mean_macro_active_f1": 0.8947380698704789,
+    "mean_male_f1": 0.8270290245545534,
+    "mean_bell_f1": 0.9091970822264946,
+    "mean_knock_f1": 0.9479881028303883,
+    "mean_background_f1": 0.9380637234344339,
+    "mean_accuracy": 0.9203929309352015
+  }
+}

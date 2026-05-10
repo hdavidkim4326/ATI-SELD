@@ -1,0 +1,96 @@
+{
+  "task906_leave_one_take_out": [
+    {
+      "job_id": "task906_430_with_task907sed_holdout_take1",
+      "holdout_take": "1",
+      "train_takes": "2,3,4",
+      "oracle_mae": 25.166318893432617,
+      "oracle_median": 8.744293212890625,
+      "oracle_p90": 83.22131423950222,
+      "within5": 0.3343558282208589,
+      "within10": 0.5429447852760736,
+      "within20": 0.7309377738825592,
+      "sed_exact_tp_mae": 25.667274475097656,
+      "sed_exact_tp_within10": 0.5430812599583282,
+      "sed_macro_active_f1": 0.8714708426091876,
+      "active_frames": 9128,
+      "rotation_degrees": "-150,-120,-90,-60,-30,0,30,60,90,120,150,180",
+      "model": "physical_seld_results_runs_909/430_yaw_augmented_doa/task906_430_with_task907sed_holdout_take1/doa_model.pt"
+    },
+    {
+      "job_id": "task906_430_with_task907sed_holdout_take2",
+      "holdout_take": "2",
+      "train_takes": "1,3,4",
+      "oracle_mae": 15.220699310302734,
+      "oracle_median": 4.81927490234375,
+      "oracle_p90": 30.881419372558554,
+      "within5": 0.5097698653929656,
+      "within10": 0.7006079027355623,
+      "within20": 0.8427051671732523,
+      "sed_exact_tp_mae": 14.654468536376953,
+      "sed_exact_tp_within10": 0.7108561967833491,
+      "sed_macro_active_f1": 0.9030998555535995,
+      "active_frames": 9212,
+      "rotation_degrees": "-150,-120,-90,-60,-30,0,30,60,90,120,150,180",
+      "model": "physical_seld_results_runs_909/430_yaw_augmented_doa/task906_430_with_task907sed_holdout_take2/doa_model.pt"
+    },
+    {
+      "job_id": "task906_430_with_task907sed_holdout_take3",
+      "holdout_take": "3",
+      "train_takes": "1,2,4",
+      "oracle_mae": 18.814754486083984,
+      "oracle_median": 5.746482849121094,
+      "oracle_p90": 53.40693893432617,
+      "within5": 0.4569361506660542,
+      "within10": 0.6730592558566835,
+      "within20": 0.8161460725769407,
+      "sed_exact_tp_mae": 18.92767333984375,
+      "sed_exact_tp_within10": 0.6723681040713081,
+      "sed_macro_active_f1": 0.9096435114486495,
+      "active_frames": 8708,
+      "rotation_degrees": "-150,-120,-90,-60,-30,0,30,60,90,120,150,180",
+      "model": "physical_seld_results_runs_909/430_yaw_augmented_doa/task906_430_with_task907sed_holdout_take3/doa_model.pt"
+    }
+  ],
+  "aggregate": {
+    "mean_oracle_mae": 19.733924229939777,
+    "mean_oracle_median": 6.436683654785156,
+    "mean_within10": 0.6388706479561065,
+    "mean_sed_exact_tp_mae": 19.749805450439453,
+    "mean_sed_macro_active_f1": 0.8947380698704789
+  },
+  "dataset_report": {
+    "manifest": "today_offline_20260429/metadata/430_yaw_augmented_static_single/yaw_augmented_static_single_manifest.csv",
+    "metadata_root": "today_offline_20260429/metadata/430_yaw_augmented_static_single",
+    "work_root": "today_offline_20260429/work/430_yaw_augmented_static_single",
+    "audio_dir": "today_offline_20260429/work/430_yaw_augmented_static_single/dataset/foa_eval/yaw_augmented",
+    "cache_root": "today_offline_20260429/work/430_yaw_augmented_static_single/cache/seld_feat_label",
+    "input_manifest": "/home/hdavidkim/Audio/ATI_Online_EXP/today_offline_20260429/metadata/430_physical_experiment/static_single_train_manifest.csv",
+    "input_static_single_files": 103,
+    "yaw_candidates": [
+      -90.0,
+      -60.0,
+      -30.0,
+      0.0,
+      30.0,
+      60.0,
+      90.0
+    ],
+    "rotation_sign": 1.0,
+    "num_augmented_files": 721,
+    "feature_dir_norm": "/home/hdavidkim/Audio/ATI_Online_EXP/today_offline_20260429/work/430_yaw_augmented_static_single/cache/seld_feat_label/foa_eval_norm"
+  },
+  "baseline_task903_static_single": {
+    "available": true,
+    "n_files": 103,
+    "predicted_class_counts": {
+      "Bell": 3008,
+      "Knock": 260,
+      "Male speech": 3438
+    },
+    "summary_json": "today_offline_20260429/outputs/430_static_single_task903_eval/run_summary.json",
+    "mean_file_error": 97.73369902912621,
+    "median_file_error": 92.761,
+    "within10_file_rate": 0.0
+  }
+}

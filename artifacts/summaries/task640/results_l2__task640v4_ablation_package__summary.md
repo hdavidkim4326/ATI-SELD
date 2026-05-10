@@ -1,13 +1,13 @@
 # Task640v4 Ablation Package
 
-## Experiment Purpose
-- Keep task640v2_both as the base objective and add only a small hold_near_best subset-specific refinement.
-- Goal: revive hold a little without introducing the global over-hold behavior seen in task640v3.
+## 실험 목적
+- task640v2_both를 base objective로 유지하고, hold_near_best subset-specific refinement만 작게 추가했습니다.
+- 목표는 task640v3에서 보였던 global over-hold behavior를 만들지 않으면서 hold를 조금 되살리는 것입니다.
 
-## Why task640v2_both remains the base
-- It is still the best generalizing line: small-val SELD 0.670437 beats lag_prev_teacher 0.673133.
-- Its weakness is under-hold: smoke and small-val hold_ratio are both 0.0.
-- task640v3 solved hold revival but broke generalization, so this experiment stayed much closer to task640v2_both.
+## task640v2_both를 base로 유지한 이유
+- 아직 best generalizing line입니다. small-val SELD 0.670437로 lag_prev_teacher 0.673133을 이깁니다.
+- 약점은 under-hold입니다. smoke와 small-val hold_ratio가 모두 0.0입니다.
+- task640v3는 hold revival은 풀었지만 generalization을 깨뜨렸기 때문에, 이 실험은 task640v2_both에 훨씬 가깝게 유지했습니다.
 
 ## Smoke Results
 | candidate | subset_extra_weight | subset_gap_weight | SELD | hold_ratio | switch_rate | yaw_MAE | gap_to_lag | gap_to_v2 | gap_to_v3 | hnb_hold_chosen | raw_hold_win | promote |
@@ -20,18 +20,18 @@
 
 ## Promotion Decision
 - smoke gate: SELD <= 0.837604, hold_ratio in (0, 0.40), gap_to_lag <= +0.007460, hold_near_best_hold_chosen_ratio > 0
-- no candidate promoted to small-val
-- closest candidate: `sw1p0_gw0p2`, SELD 0.837939 vs task640v2_both 0.837604, hold_ratio 0.1497, hold_near_best_hold_chosen_ratio 0.2545
+- small-val로 올릴 candidate는 없었습니다.
+- 가장 가까웠던 candidate는 `sw1p0_gw0p2`입니다. SELD 0.837939 vs task640v2_both 0.837604, hold_ratio 0.1497, hold_near_best_hold_chosen_ratio 0.2545입니다.
 
-## Interpretation
-- Small subset-only refinement can revive hold a little without exploding into task640v3-style over-hold.
-- The best candidate is very close to task640v2_both, which means the direction is not obviously wrong.
-- But it still does not clear the smoke gate, so current evidence is not strong enough to spend small-val budget on it.
-- Therefore the best generalizing line stays task640v2_both.
+## 해석
+- small subset-only refinement는 task640v3-style over-hold로 폭발하지 않으면서 hold를 조금 되살릴 수 있습니다.
+- best candidate가 task640v2_both에 매우 가까우므로, 방향 자체가 명백히 틀렸다고 보기는 어렵습니다.
+- 하지만 smoke gate를 넘지 못했기 때문에, 현재 evidence만으로 small-val budget을 쓰기에는 부족합니다.
+- 따라서 best generalizing line은 task640v2_both로 유지합니다.
 
-## Recommendation
-- Final candidate recommendation: none promoted
+## 추천
+- Final candidate recommendation: promoted candidate는 없습니다
 - Best near-miss: `sw1p0_gw0p2`
-- full run: not allowed
-- task64: not allowed
-- next step: if we continue this line, tune only around the near-miss setting instead of sweeping wider.
+- full run: 진행하지 않습니다
+- task64: 진행하지 않습니다
+- next step: 이 line을 계속한다면 더 넓게 sweep하지 말고 near-miss setting 주변만 조정하는 것이 좋습니다.

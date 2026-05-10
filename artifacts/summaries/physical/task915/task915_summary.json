@@ -1,0 +1,214 @@
+{
+  "config": {
+    "base_predictions": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/static_task913_k4_on_synthetic/task914_static_task913_k4_file_predictions.csv",
+    "frame_features": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/synthetic_frame_features/task912_frame_features.csv",
+    "output_root": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_915/synthetic_guard",
+    "holdout_takes": "1,2,3",
+    "false_penalties": "0,5,10,20"
+  },
+  "policies": {
+    "task913_k4_base": {
+      "policy": "task913_k4_base",
+      "n": 27,
+      "mean_loss": 57.1722662835227,
+      "mean_yaw0_loss": 57.12174964024769,
+      "mean_heuristic_loss": 57.41485041851758,
+      "mean_oracle_loss": 53.98676948492081,
+      "gain_vs_yaw0": -0.05051664327501121,
+      "gain_vs_heuristic": 0.24258413499489068,
+      "oracle_gap": 3.1854967986018776,
+      "intervention_rate": 0.6666666666666666,
+      "guard_hold_rate": 0.0,
+      "false_correction_rate": 0.25925925925925924,
+      "helpful_intervention_rate": 0.4074074074074074,
+      "selected_yaw_counts": {
+        "-60": 1,
+        "-90": 9,
+        "0": 9,
+        "-30": 2,
+        "90": 4,
+        "60": 2
+      },
+      "scenario_metrics": [
+        {
+          "scenario_type": "moving_single",
+          "n": 9,
+          "mean_loss": 61.27942192293972,
+          "gain_vs_yaw0": -0.8606096060265389,
+          "gain_vs_heuristic": 0.12800902855912788,
+          "false_correction_rate": 0.4444444444444444,
+          "helpful_intervention_rate": 0.3333333333333333
+        },
+        {
+          "scenario_type": "static_overlap",
+          "n": 18,
+          "mean_loss": 55.11868846381418,
+          "gain_vs_yaw0": 0.35452983810075267,
+          "gain_vs_heuristic": 0.29987168821277205,
+          "false_correction_rate": 0.16666666666666666,
+          "helpful_intervention_rate": 0.4444444444444444
+        }
+      ]
+    },
+    "manual_prediction_guard": {
+      "policy": "manual_prediction_guard",
+      "n": 27,
+      "mean_loss": 56.437252746619556,
+      "mean_yaw0_loss": 57.12174964024769,
+      "mean_heuristic_loss": 57.41485041851758,
+      "mean_oracle_loss": 53.98676948492081,
+      "gain_vs_yaw0": 0.6844968936281312,
+      "gain_vs_heuristic": 0.977597671898033,
+      "oracle_gap": 2.4504832616987353,
+      "intervention_rate": 0.4074074074074074,
+      "guard_hold_rate": 0.25925925925925924,
+      "false_correction_rate": 0.07407407407407407,
+      "helpful_intervention_rate": 0.3333333333333333,
+      "selected_yaw_counts": {
+        "0": 16,
+        "-90": 6,
+        "90": 2,
+        "-30": 1,
+        "60": 2
+      },
+      "scenario_metrics": [
+        {
+          "scenario_type": "moving_single",
+          "n": 9,
+          "mean_loss": 60.22433845522902,
+          "gain_vs_yaw0": 0.19447386168415667,
+          "gain_vs_heuristic": 1.1830924962698235,
+          "false_correction_rate": 0.0,
+          "helpful_intervention_rate": 0.2222222222222222
+        },
+        {
+          "scenario_type": "static_overlap",
+          "n": 18,
+          "mean_loss": 54.543709892314816,
+          "gain_vs_yaw0": 0.9295084096001184,
+          "gain_vs_heuristic": 0.8748502597121378,
+          "false_correction_rate": 0.1111111111111111,
+          "helpful_intervention_rate": 0.3888888888888889
+        }
+      ]
+    },
+    "take_tuned_prediction_guard": {
+      "policy": "take_tuned_prediction_guard",
+      "n": 27,
+      "mean_loss": 57.40615385922838,
+      "mean_yaw0_loss": 57.12174964024769,
+      "mean_heuristic_loss": 57.41485041851758,
+      "mean_oracle_loss": 53.98676948492081,
+      "gain_vs_yaw0": -0.2844042189806925,
+      "gain_vs_heuristic": 0.008696559289209337,
+      "oracle_gap": 3.4193843743075587,
+      "intervention_rate": 0.4074074074074074,
+      "guard_hold_rate": 0.25925925925925924,
+      "false_correction_rate": 0.14814814814814814,
+      "helpful_intervention_rate": 0.25925925925925924,
+      "selected_yaw_counts": {
+        "0": 16,
+        "-90": 8,
+        "90": 2,
+        "60": 1
+      },
+      "scenario_metrics": [
+        {
+          "scenario_type": "moving_single",
+          "n": 9,
+          "mean_loss": 60.51046662472879,
+          "gain_vs_yaw0": -0.09165430781562062,
+          "gain_vs_heuristic": 0.8969643267700462,
+          "false_correction_rate": 0.1111111111111111,
+          "helpful_intervention_rate": 0.2222222222222222
+        },
+        {
+          "scenario_type": "static_overlap",
+          "n": 18,
+          "mean_loss": 55.85399747647816,
+          "gain_vs_yaw0": -0.3807791745632285,
+          "gain_vs_heuristic": -0.4354373244512091,
+          "false_correction_rate": 0.16666666666666666,
+          "helpful_intervention_rate": 0.2777777777777778
+        }
+      ]
+    }
+  },
+  "fold_summary": [
+    {
+      "holdout_take": 1,
+      "n_train": 18,
+      "n_val": 9,
+      "config_margin_threshold": 0.0,
+      "config_segment_threshold": 10.0,
+      "config_active_rate_threshold": 0.68,
+      "config_dominant_threshold": 0.8,
+      "config_gain_threshold": 5.0,
+      "config_false_penalty": 0.0,
+      "config_train_objective": 50.79531291436809,
+      "train_mean_loss": 50.79531291436809,
+      "train_gain_vs_yaw0": 1.0340367265332147,
+      "train_false_correction_rate": 0.0,
+      "train_guard_hold_rate": 0.2222222222222222,
+      "val_mean_loss": 68.8710895541212,
+      "val_gain_vs_yaw0": -1.1645399151807672,
+      "val_gain_vs_heuristic": -0.770650704546758,
+      "val_false_correction_rate": 0.3333333333333333,
+      "val_guard_hold_rate": 0.1111111111111111
+    },
+    {
+      "holdout_take": 2,
+      "n_train": 18,
+      "n_val": 9,
+      "config_margin_threshold": 3.0,
+      "config_segment_threshold": 10.0,
+      "config_active_rate_threshold": 0.68,
+      "config_dominant_threshold": 0.8,
+      "config_gain_threshold": 5.0,
+      "config_false_penalty": 0.0,
+      "config_train_objective": 60.32609759448378,
+      "train_mean_loss": 60.32609759448378,
+      "train_gain_vs_yaw0": 0.16513331569967585,
+      "train_false_correction_rate": 0.05555555555555555,
+      "train_guard_hold_rate": 0.3888888888888889,
+      "val_mean_loss": 49.78533167263769,
+      "val_gain_vs_yaw0": 0.5974554277384669,
+      "val_gain_vs_heuristic": -1.3088361393276378,
+      "val_false_correction_rate": 0.0,
+      "val_guard_hold_rate": 0.5555555555555556
+    },
+    {
+      "holdout_take": 3,
+      "n_train": 18,
+      "n_val": 9,
+      "config_margin_threshold": 1.0,
+      "config_segment_threshold": 10.0,
+      "config_active_rate_threshold": 0.68,
+      "config_dominant_threshold": 0.8,
+      "config_gain_threshold": 0.0,
+      "config_false_penalty": 0.0,
+      "config_train_objective": 58.0123770515651,
+      "train_mean_loss": 58.0123770515651,
+      "train_gain_vs_yaw0": 1.0322913180931848,
+      "train_false_correction_rate": 0.1111111111111111,
+      "train_guard_hold_rate": 0.2222222222222222,
+      "val_mean_loss": 53.56204035092623,
+      "val_gain_vs_yaw0": -0.28612816949977726,
+      "val_gain_vs_heuristic": 2.105576521742024,
+      "val_false_correction_rate": 0.1111111111111111,
+      "val_guard_hold_rate": 0.1111111111111111
+    }
+  ],
+  "winner_policy": "manual_prediction_guard",
+  "outputs": {
+    "summary_json": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_915/synthetic_guard/task915_summary.json",
+    "file_predictions_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_915/synthetic_guard/task915_file_predictions.csv",
+    "fold_summary_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_915/synthetic_guard/task915_fold_summary.csv",
+    "false_corrections_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_915/synthetic_guard/task915_false_corrections.csv"
+  },
+  "notes": [
+    "Guards only veto non-zero Task913 k4 yaw selections and fall back to yaw0.",
+    "The manual guard uses prediction-only thresholds selected after Task914B diagnostics.",
+    "The take-tuned guard chooses thresholds on non-held-out synthetic takes and evaluates on the held-out take."
+  ]
+}

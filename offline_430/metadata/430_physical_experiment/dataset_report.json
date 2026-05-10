@@ -1,0 +1,79 @@
+{
+  "input_root": "today_offline_20260429/inputs/4:30",
+  "output_root": "today_offline_20260429/metadata/430_physical_experiment",
+  "static_single_link_root": "today_offline_20260429/work/430_static_single_inputs",
+  "num_valid_files": 112,
+  "num_parse_errors": 0,
+  "scenario_counts": {
+    "static_overlap": 6,
+    "moving_single": 3,
+    "static_single": 103
+  },
+  "class_file_counts": {
+    "male_speech": 40,
+    "bell": 40,
+    "knock": 38
+  },
+  "take_counts": {
+    "1": 42,
+    "2": 33,
+    "3": 33,
+    "4": 4
+  },
+  "angle_counts_by_class": {
+    "male_speech": {
+      "-120": 4,
+      "-30": 5,
+      "60": 4,
+      "150": 4,
+      "-150": 3,
+      "-60": 3,
+      "-90": 3,
+      "0": 3,
+      "120": 3,
+      "30": 3,
+      "90": 4
+    },
+    "bell": {
+      "-120": 4,
+      "-90": 4,
+      "60": 4,
+      "120": 4,
+      "-150": 3,
+      "-30": 3,
+      "-60": 4,
+      "0": 3,
+      "150": 3,
+      "30": 3,
+      "90": 4
+    },
+    "knock": {
+      "-30": 4,
+      "-90": 4,
+      "150": 4,
+      "120": 4,
+      "-120": 3,
+      "-150": 3,
+      "-60": 3,
+      "0": 3,
+      "30": 3,
+      "60": 3,
+      "90": 3
+    }
+  },
+  "manifests": {
+    "all": "today_offline_20260429/metadata/430_physical_experiment/recording_manifest.csv",
+    "static_single_train": "today_offline_20260429/metadata/430_physical_experiment/static_single_train_manifest.csv",
+    "eval_scene": "today_offline_20260429/metadata/430_physical_experiment/eval_scene_manifest.csv",
+    "metadata_dir": "today_offline_20260429/metadata/430_physical_experiment/metadata_csv"
+  },
+  "parse_errors": [],
+  "warnings": [
+    "Class code rule says 1,3 = Male speech + Knock. If this was meant to be Male speech + Bell, rename/use 1,2 or edit the manifest."
+  ],
+  "label_policy": {
+    "static_single": "label azimuth = physical angle in filename",
+    "static_overlap": "same physical angle is assigned to each listed class",
+    "moving_single": "angle is linearly interpolated from start to end over detected active frames"
+  }
+}

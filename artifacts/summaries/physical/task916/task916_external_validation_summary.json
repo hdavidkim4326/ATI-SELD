@@ -1,0 +1,194 @@
+{
+  "config": {
+    "predictions": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_916/external_synthetic_guard/task915_file_predictions.csv",
+    "output_root": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_916/external_validation_report",
+    "bootstrap_samples": 10000,
+    "seed": 916
+  },
+  "policies": {
+    "manual_prediction_guard": {
+      "policy": "manual_prediction_guard",
+      "n": 27,
+      "mean_loss": 55.07826143851982,
+      "gain_vs_yaw0": 1.047387311443183,
+      "gain_vs_heuristic": -0.14471204254230993,
+      "false_correction_rate": 0.07407407407407407,
+      "helpful_intervention_rate": 0.2962962962962963,
+      "gain_vs_yaw0_ci": {
+        "mean": 1.0434919125313422,
+        "ci_low": -0.007075566909276658,
+        "ci_high": 2.3421565017172203
+      },
+      "gain_vs_heuristic_ci": {
+        "mean": -0.13795615661958757,
+        "ci_low": -1.3725089249454074,
+        "ci_high": 1.1056311576641367
+      },
+      "loss_ci": {
+        "mean": 55.087509434395315,
+        "ci_low": 50.582621565732104,
+        "ci_high": 59.525500485568216
+      },
+      "scenario_metrics": [
+        {
+          "scenario_type": "moving_single",
+          "n": 9,
+          "mean_loss": 60.286531467572914,
+          "gain_vs_yaw0": -0.24215841426460274,
+          "gain_vs_heuristic": -0.7125570399478021,
+          "false_correction_rate": 0.1111111111111111,
+          "gain_vs_yaw0_ci": {
+            "mean": -0.2417709608017794,
+            "ci_low": -0.7264752427938083,
+            "ci_high": 0.0
+          }
+        },
+        {
+          "scenario_type": "static_overlap",
+          "n": 18,
+          "mean_loss": 52.47412642399326,
+          "gain_vs_yaw0": 1.6921601742970762,
+          "gain_vs_heuristic": 0.13921045616043612,
+          "false_correction_rate": 0.05555555555555555,
+          "gain_vs_yaw0_ci": {
+            "mean": 1.6933494791940633,
+            "ci_low": 0.16856510483211062,
+            "ci_high": 3.551001599385122
+          }
+        }
+      ]
+    },
+    "take_tuned_prediction_guard": {
+      "policy": "take_tuned_prediction_guard",
+      "n": 27,
+      "mean_loss": 54.74718798391065,
+      "gain_vs_yaw0": 1.3784607660523525,
+      "gain_vs_heuristic": 0.1863614120668594,
+      "false_correction_rate": 0.18518518518518517,
+      "helpful_intervention_rate": 0.5185185185185185,
+      "gain_vs_yaw0_ci": {
+        "mean": 1.3825736745531882,
+        "ci_low": 0.1742382724895772,
+        "ci_high": 2.740910180097852
+      },
+      "gain_vs_heuristic_ci": {
+        "mean": 0.19232160217894995,
+        "ci_low": -1.2718220245762504,
+        "ci_high": 1.6575597034407479
+      },
+      "loss_ci": {
+        "mean": 54.783680545602294,
+        "ci_low": 50.436574702734305,
+        "ci_high": 59.06078893848554
+      },
+      "scenario_metrics": [
+        {
+          "scenario_type": "moving_single",
+          "n": 9,
+          "mean_loss": 59.61694062861029,
+          "gain_vs_yaw0": 0.42743242469802567,
+          "gain_vs_heuristic": -0.042966200985173626,
+          "false_correction_rate": 0.2222222222222222,
+          "gain_vs_yaw0_ci": {
+            "mean": 0.4246827335347432,
+            "ci_low": -0.8552690149706782,
+            "ci_high": 1.7258408723355696
+          }
+        },
+        {
+          "scenario_type": "static_overlap",
+          "n": 18,
+          "mean_loss": 52.31231166156082,
+          "gain_vs_yaw0": 1.853974936729516,
+          "gain_vs_heuristic": 0.30102521859287595,
+          "false_correction_rate": 0.16666666666666666,
+          "gain_vs_yaw0_ci": {
+            "mean": 1.8428625663635014,
+            "ci_low": 0.15218650531846173,
+            "ci_high": 3.7741786156912243
+          }
+        }
+      ]
+    },
+    "task913_k4_base": {
+      "policy": "task913_k4_base",
+      "n": 27,
+      "mean_loss": 54.74121971772292,
+      "gain_vs_yaw0": 1.3844290322400807,
+      "gain_vs_heuristic": 0.19232967825458758,
+      "false_correction_rate": 0.2222222222222222,
+      "helpful_intervention_rate": 0.5925925925925926,
+      "gain_vs_yaw0_ci": {
+        "mean": 1.390369608468116,
+        "ci_low": 0.13383853959956515,
+        "ci_high": 2.8060849366933858
+      },
+      "gain_vs_heuristic_ci": {
+        "mean": 0.18911064724220794,
+        "ci_low": -1.2596650447606015,
+        "ci_high": 1.6078504198956176
+      },
+      "loss_ci": {
+        "mean": 54.76065038926973,
+        "ci_low": 50.38497458212663,
+        "ci_high": 59.11927896134636
+      },
+      "scenario_metrics": [
+        {
+          "scenario_type": "moving_single",
+          "n": 9,
+          "mean_loss": 59.5990358300471,
+          "gain_vs_yaw0": 0.4453372232612101,
+          "gain_vs_heuristic": -0.025061402421989162,
+          "false_correction_rate": 0.3333333333333333,
+          "gain_vs_yaw0_ci": {
+            "mean": 0.4553563585522267,
+            "ci_low": -1.1398638870732327,
+            "ci_high": 2.0253297482584616
+          }
+        },
+        {
+          "scenario_type": "static_overlap",
+          "n": 18,
+          "mean_loss": 52.31231166156082,
+          "gain_vs_yaw0": 1.853974936729516,
+          "gain_vs_heuristic": 0.30102521859287595,
+          "false_correction_rate": 0.16666666666666666,
+          "gain_vs_yaw0_ci": {
+            "mean": 1.8462578585762348,
+            "ci_low": 0.20058406905994264,
+            "ci_high": 3.744869507198532
+          }
+        }
+      ]
+    }
+  },
+  "paired_comparisons": [
+    {
+      "policy_a": "manual_prediction_guard",
+      "policy_b": "task913_k4_base",
+      "n": 27,
+      "mean_loss_reduction_a_vs_b": -0.3370417207968975,
+      "ci": {
+        "mean": -0.33561552489529406,
+        "ci_low": -1.0429138312466488,
+        "ci_high": 0.30918696292582604
+      }
+    },
+    {
+      "policy_a": "manual_prediction_guard",
+      "policy_b": "take_tuned_prediction_guard",
+      "n": 27,
+      "mean_loss_reduction_a_vs_b": -0.33107345460916937,
+      "ci": {
+        "mean": -0.328325139122718,
+        "ci_low": -0.9807211264662385,
+        "ci_high": 0.2158917732797587
+      }
+    }
+  ],
+  "notes": [
+    "Bootstrap CI is file-level paired resampling over this synthetic split.",
+    "This split uses different recipes from Task914 but not independent new recordings."
+  ]
+}

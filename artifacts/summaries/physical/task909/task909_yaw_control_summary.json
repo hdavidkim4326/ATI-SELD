@@ -1,0 +1,116 @@
+{
+  "n_source_files": 99,
+  "n_yaw_rows": 693,
+  "policy_summary": {
+    "mean_yaw0_loss": 27.238101597862336,
+    "mean_oracle_loss": 21.974729204186463,
+    "mean_oracle_gain": 5.263372393675878,
+    "mean_heuristic_loss": 24.916620431946406,
+    "mean_heuristic_gain": 2.321481165915933,
+    "oracle_improved_rate": 0.9494949494949495,
+    "heuristic_improved_rate": 0.6868686868686869
+  },
+  "fixed_yaw_summary": [
+    {
+      "yaw_deg": -90.0,
+      "n_files": 99,
+      "mean_control_loss": 24.91495684889897,
+      "mean_active_f1": 0.8982980469978202,
+      "mean_doa_mae_on_tp": 18.81283966876819
+    },
+    {
+      "yaw_deg": -60.0,
+      "n_files": 99,
+      "mean_control_loss": 25.384177134472555,
+      "mean_active_f1": 0.8973186562841345,
+      "mean_doa_mae_on_tp": 19.22329651152062
+    },
+    {
+      "yaw_deg": -30.0,
+      "n_files": 99,
+      "mean_control_loss": 26.307536822439694,
+      "mean_active_f1": 0.8942578417768712,
+      "mean_doa_mae_on_tp": 19.963007329051965
+    },
+    {
+      "yaw_deg": 0.0,
+      "n_files": 99,
+      "mean_control_loss": 27.238101597862336,
+      "mean_active_f1": 0.8919124629646709,
+      "mean_doa_mae_on_tp": 20.752849375742578
+    },
+    {
+      "yaw_deg": 30.0,
+      "n_files": 99,
+      "mean_control_loss": 26.867267075475958,
+      "mean_active_f1": 0.8946856622547574,
+      "mean_doa_mae_on_tp": 20.5484068107614
+    },
+    {
+      "yaw_deg": 60.0,
+      "n_files": 99,
+      "mean_control_loss": 25.93087790476303,
+      "mean_active_f1": 0.8961004403798961,
+      "mean_doa_mae_on_tp": 19.6969043275568
+    },
+    {
+      "yaw_deg": 90.0,
+      "n_files": 99,
+      "mean_control_loss": 25.90027820117931,
+      "mean_active_f1": 0.8959925715689067,
+      "mean_doa_mae_on_tp": 19.659832495313715
+    }
+  ],
+  "scenario_summary": [
+    {
+      "scenario_type": "static_single",
+      "n_files": 99,
+      "mean_yaw0_loss": 27.238101597862336,
+      "mean_oracle_loss": 21.974729204186463,
+      "mean_oracle_gain": 5.263372393675878,
+      "mean_heuristic_loss": 24.916620431946406,
+      "mean_heuristic_gain": 2.321481165915933,
+      "oracle_improved_rate": 0.9494949494949495,
+      "heuristic_improved_rate": 0.6868686868686869
+    }
+  ],
+  "config": {
+    "manifest": "/home/hdavidkim/Audio/ATI_Online_EXP/today_offline_20260429/metadata/430_physical_experiment/eval_scene_manifest.csv",
+    "output_root": "physical_seld_results_runs_909/430_yaw_augmented_control_eval",
+    "work_root": "today_offline_20260429/work/430_yaw_augmented_control_eval",
+    "sed_root": "physical_seld_results_runs_909/430_yaw_augmented_sed_gate",
+    "doa_root": "physical_seld_results_runs_909/430_yaw_augmented_doa",
+    "source_wts": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_cache_adaptive/seld_feat_label/foa_wts",
+    "channel_order": "ambix",
+    "target_sample_rate": 24000,
+    "rotation_sign": 1.0,
+    "yaw_candidates": "-90,-60,-30,0,30,60,90",
+    "eval_takes": "1,2,3",
+    "scenario_filter": "static_single",
+    "min_sed_score": 0.0,
+    "batch_size": 512,
+    "miss_penalty_deg": 60.0,
+    "clean": true,
+    "device": "cpu"
+  },
+  "yaw_candidates": [
+    -90.0,
+    -60.0,
+    -30.0,
+    0.0,
+    30.0,
+    60.0,
+    90.0
+  ],
+  "outputs": {
+    "yaw_sweep_rows": "physical_seld_results_runs_909/430_yaw_augmented_control_eval/yaw_sweep_rows.csv",
+    "control_file_summary": "physical_seld_results_runs_909/430_yaw_augmented_control_eval/control_file_summary.csv",
+    "prepared_yaw_manifest": "physical_seld_results_runs_909/430_yaw_augmented_control_eval/prepared_yaw_manifest.csv"
+  },
+  "notes": [
+    "control_loss = DOA_MAE_on_true-positive_events + miss_penalty_deg * (1 - active_F1). Lower is better.",
+    "oracle chooses the best virtual yaw per file using ground-truth labels.",
+    "heuristic chooses the yaw candidate closest to centering the yaw0 mean predicted azimuth.",
+    "Overlap scenes are stress tests because the current local two-stage model predicts one active class per frame."
+  ]
+}

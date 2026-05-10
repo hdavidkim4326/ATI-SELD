@@ -1,0 +1,134 @@
+{
+  "config": {
+    "yaw_sweep_rows": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_909/430_yaw_augmented_control_eval/yaw_sweep_rows.csv",
+    "control_file_summary": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_909/430_yaw_augmented_control_eval/control_file_summary.csv",
+    "output_root": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector",
+    "holdout_takes": [
+      1,
+      2,
+      3
+    ],
+    "ridge_lambdas": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "movement_costs": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0,
+      10.0
+    ],
+    "gain_thresholds": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0,
+      10.0
+    ],
+    "margin_thresholds": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "false_correction_penalty": 2.0,
+    "min_train_intervention_rate": 0.02,
+    "candidate_yaws": [
+      -90.0,
+      -60.0,
+      -30.0,
+      0.0,
+      30.0,
+      60.0,
+      90.0
+    ],
+    "state_uses_ground_truth_angle": false
+  },
+  "aggregate": {
+    "n_files": 99,
+    "yaw0_mean_loss": 27.23810159786234,
+    "heuristic_mean_loss": 24.916620431946413,
+    "oracle_mean_loss": 21.974729204186463,
+    "train_best_fixed_mean_loss": 25.589898198732836,
+    "policies": {
+      "ridge_scorer": {
+        "policy": "ridge_scorer",
+        "n": 99,
+        "mean_loss": 24.67378642380084,
+        "mean_yaw0_loss": 27.23810159786234,
+        "mean_heuristic_loss": 24.916620431946413,
+        "mean_oracle_loss": 21.974729204186463,
+        "gain_vs_yaw0": 2.5643151740614933,
+        "gain_vs_heuristic": 0.24283400814556078,
+        "oracle_gap": 2.699057219614384,
+        "intervention_rate": 0.8282828282828283,
+        "false_correction_rate": 0.20202020202020202,
+        "helpful_intervention_rate": 0.6262626262626263,
+        "selected_yaw_counts": {
+          "90": 20,
+          "-90": 57,
+          "30": 1,
+          "0": 17,
+          "-60": 2,
+          "-30": 1,
+          "60": 1
+        }
+      },
+      "heuristic_gate": {
+        "policy": "heuristic_gate",
+        "n": 99,
+        "mean_loss": 25.525303372824908,
+        "mean_yaw0_loss": 27.23810159786234,
+        "mean_heuristic_loss": 24.916620431946413,
+        "mean_oracle_loss": 21.974729204186463,
+        "gain_vs_yaw0": 1.7127982250374323,
+        "gain_vs_heuristic": -0.6086829408785004,
+        "oracle_gap": 3.550574168638444,
+        "intervention_rate": 0.6767676767676768,
+        "false_correction_rate": 0.15151515151515152,
+        "helpful_intervention_rate": 0.5252525252525253,
+        "selected_yaw_counts": {
+          "90": 21,
+          "0": 32,
+          "30": 6,
+          "60": 7,
+          "-90": 23,
+          "-60": 7,
+          "-30": 3
+        }
+      }
+    }
+  },
+  "winner_policy": "ridge_scorer",
+  "outputs": {
+    "summary_json": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector/task910_summary.json",
+    "fold_summary_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector/task910_fold_summary.csv",
+    "file_predictions_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector/task910_file_predictions.csv",
+    "fixed_yaw_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector/task910_train_selected_fixed_yaw.csv",
+    "report": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector/TASK910_REPORT.md"
+  }
+}

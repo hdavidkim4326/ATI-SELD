@@ -1,0 +1,4 @@
+holdout_take,n_train_static_files,n_eval_synthetic_files,proposal_strategy,topk,lambda,movement_cost,gain_threshold,margin_threshold,train_best_fixed_yaw,eval_mean_loss,eval_gain_vs_yaw0,eval_gain_vs_heuristic,eval_oracle_gap,eval_false_correction_rate,eval_helpful_intervention_rate,eval_mean_candidate_count,eval_selected_yaw_counts
+1,66,9,core_fixed_neighbors,4,100.0,0.0,1.0,0.0,-60.0,69.20053301485967,-1.4939833759192425,-1.1000941652852134,4.918690458959077,0.4444444444444444,0.4444444444444444,4.0,"{""-60"": 1, ""-90"": 7, ""0"": 1}"
+2,66,9,core_fixed_neighbors,4,10.0,0.0,0.0,0.0,-90.0,48.57279469694028,1.8099924034358708,-0.09629916363022772,2.8727684827747737,0.1111111111111111,0.7777777777777778,4.0,"{""-30"": 2, ""0"": 1, ""60"": 2, ""90"": 4}"
+3,66,9,core_fixed_neighbors,4,1.0,0.0,0.0,0.0,-90.0,53.74347113876815,-0.4675589573416943,1.9241457339001045,1.7650314540717886,0.2222222222222222,0.0,4.0,"{""-90"": 2, ""0"": 7}"

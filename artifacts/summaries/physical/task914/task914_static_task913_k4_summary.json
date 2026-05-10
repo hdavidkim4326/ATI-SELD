@@ -1,0 +1,141 @@
+{
+  "config": {
+    "train_yaw_sweep_rows": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_909/430_yaw_augmented_control_eval/yaw_sweep_rows.csv",
+    "train_control_file_summary": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_909/430_yaw_augmented_control_eval/control_file_summary.csv",
+    "train_frame_features": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_912/frame_feature_selector/task912_frame_features.csv",
+    "train_task910_predictions": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_910/conservative_yaw_selector/task910_file_predictions.csv",
+    "task913_fold_summary": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_913/topk_probe_selector/task913_fold_summary.csv",
+    "eval_yaw_sweep_rows": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/synthetic_mixture_yaw_eval/yaw_sweep_rows.csv",
+    "eval_control_file_summary": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/synthetic_mixture_yaw_eval/control_file_summary.csv",
+    "eval_frame_features": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/synthetic_frame_features/task912_frame_features.csv",
+    "output_root": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/static_task913_k4_on_synthetic",
+    "policy": "topk_probe_k4"
+  },
+  "policy": "topk_probe_k4",
+  "aggregate": {
+    "policy": "topk_probe_k4",
+    "n": 27,
+    "mean_loss": 57.1722662835227,
+    "mean_yaw0_loss": 57.12174964024769,
+    "mean_heuristic_loss": 57.41485041851758,
+    "mean_oracle_loss": 53.98676948492081,
+    "gain_vs_yaw0": -0.05051664327501121,
+    "gain_vs_heuristic": 0.24258413499489068,
+    "oracle_gap": 3.1854967986018776,
+    "intervention_rate": 0.6666666666666666,
+    "false_correction_rate": 0.25925925925925924,
+    "helpful_intervention_rate": 0.4074074074074074,
+    "selected_yaw_counts": {
+      "-60": 1,
+      "-90": 9,
+      "0": 9,
+      "-30": 2,
+      "90": 4,
+      "60": 2
+    },
+    "mean_candidate_count": 4.0,
+    "scenario_metrics": [
+      {
+        "scenario_type": "moving_single",
+        "n": 9,
+        "mean_loss": 61.27942192293972,
+        "mean_yaw0_loss": 60.418812316913176,
+        "mean_heuristic_loss": 61.407430951498846,
+        "mean_oracle_loss": 58.52908566611417,
+        "gain_vs_yaw0": -0.8606096060265389,
+        "gain_vs_heuristic": 0.12800902855912788,
+        "oracle_gap": 2.7503362568255563,
+        "false_correction_rate": 0.4444444444444444,
+        "helpful_intervention_rate": 0.3333333333333333
+      },
+      {
+        "scenario_type": "static_overlap",
+        "n": 18,
+        "mean_loss": 55.11868846381418,
+        "mean_yaw0_loss": 55.47321830191493,
+        "mean_heuristic_loss": 55.418560152026956,
+        "mean_oracle_loss": 51.71561139432414,
+        "gain_vs_yaw0": 0.35452983810075267,
+        "gain_vs_heuristic": 0.29987168821277205,
+        "oracle_gap": 3.4030770694900383,
+        "false_correction_rate": 0.16666666666666666,
+        "helpful_intervention_rate": 0.4444444444444444
+      }
+    ],
+    "n_train_static_files": 99,
+    "n_eval_synthetic_files": 27,
+    "evaluation_mode": "static_task913_k4_applied_to_synthetic_external_stress"
+  },
+  "fold_summary": [
+    {
+      "holdout_take": 1,
+      "n_train_static_files": 66,
+      "n_eval_synthetic_files": 9,
+      "proposal_strategy": "core_fixed_neighbors",
+      "topk": 4,
+      "lambda": 100.0,
+      "movement_cost": 0.0,
+      "gain_threshold": 1.0,
+      "margin_threshold": 0.0,
+      "train_best_fixed_yaw": -60.0,
+      "eval_mean_loss": 69.20053301485967,
+      "eval_gain_vs_yaw0": -1.4939833759192425,
+      "eval_gain_vs_heuristic": -1.1000941652852134,
+      "eval_oracle_gap": 4.918690458959077,
+      "eval_false_correction_rate": 0.4444444444444444,
+      "eval_helpful_intervention_rate": 0.4444444444444444,
+      "eval_mean_candidate_count": 4.0,
+      "eval_selected_yaw_counts": "{\"-60\": 1, \"-90\": 7, \"0\": 1}"
+    },
+    {
+      "holdout_take": 2,
+      "n_train_static_files": 66,
+      "n_eval_synthetic_files": 9,
+      "proposal_strategy": "core_fixed_neighbors",
+      "topk": 4,
+      "lambda": 10.0,
+      "movement_cost": 0.0,
+      "gain_threshold": 0.0,
+      "margin_threshold": 0.0,
+      "train_best_fixed_yaw": -90.0,
+      "eval_mean_loss": 48.57279469694028,
+      "eval_gain_vs_yaw0": 1.8099924034358708,
+      "eval_gain_vs_heuristic": -0.09629916363022772,
+      "eval_oracle_gap": 2.8727684827747737,
+      "eval_false_correction_rate": 0.1111111111111111,
+      "eval_helpful_intervention_rate": 0.7777777777777778,
+      "eval_mean_candidate_count": 4.0,
+      "eval_selected_yaw_counts": "{\"-30\": 2, \"0\": 1, \"60\": 2, \"90\": 4}"
+    },
+    {
+      "holdout_take": 3,
+      "n_train_static_files": 66,
+      "n_eval_synthetic_files": 9,
+      "proposal_strategy": "core_fixed_neighbors",
+      "topk": 4,
+      "lambda": 1.0,
+      "movement_cost": 0.0,
+      "gain_threshold": 0.0,
+      "margin_threshold": 0.0,
+      "train_best_fixed_yaw": -90.0,
+      "eval_mean_loss": 53.74347113876815,
+      "eval_gain_vs_yaw0": -0.4675589573416943,
+      "eval_gain_vs_heuristic": 1.9241457339001045,
+      "eval_oracle_gap": 1.7650314540717886,
+      "eval_false_correction_rate": 0.2222222222222222,
+      "eval_helpful_intervention_rate": 0.0,
+      "eval_mean_candidate_count": 4.0,
+      "eval_selected_yaw_counts": "{\"-90\": 2, \"0\": 7}"
+    }
+  ],
+  "outputs": {
+    "summary_json": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/static_task913_k4_on_synthetic/task914_static_task913_k4_summary.json",
+    "fold_summary_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/static_task913_k4_on_synthetic/task914_static_task913_k4_fold_summary.csv",
+    "file_predictions_csv": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_runs_914/static_task913_k4_on_synthetic/task914_static_task913_k4_file_predictions.csv"
+  },
+  "notes": [
+    "Ridge scorers are trained on original static-single Task909/Task912 tables only.",
+    "Task913 k=4 fold configs are reused from the static-single run.",
+    "Synthetic overlap/moving files are used only as external stress evaluation."
+  ]
+}

@@ -1,0 +1,1210 @@
+{
+  "task": "task914A_synthetic_mixtures",
+  "source_manifest": "today_offline_20260429/metadata/430_physical_experiment/static_single_train_manifest.csv",
+  "manifest": "today_offline_20260429/metadata/task914_synthetic_mixtures/synthetic_eval_manifest.csv",
+  "audio_dir": "today_offline_20260429/inputs/task914_synthetic_mixtures",
+  "metadata_dir": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv",
+  "n_files": 27,
+  "scenario_counts": {
+    "static_overlap": 18,
+    "moving_single": 9
+  },
+  "class_mapping": {
+    "1": {
+      "local_id": 1,
+      "dcase_id": 1,
+      "label": "Male speech",
+      "slug": "male_speech"
+    },
+    "2": {
+      "local_id": 2,
+      "dcase_id": 11,
+      "label": "Bell",
+      "slug": "bell"
+    },
+    "3": {
+      "local_id": 3,
+      "dcase_id": 12,
+      "label": "Knock",
+      "slug": "knock"
+    }
+  },
+  "notes": [
+    "All source components are real 4-channel FOA static-single recordings.",
+    "The overlap scenes are linear FOA mixtures with controlled onset and SNR.",
+    "The moving scenes are discrete angle sequences, not continuous physical motion.",
+    "Rows are marked usable_for_l2_eval=1 and usable_for_doa_training=0."
+  ],
+  "scenes": [
+    {
+      "file_id": "task914_syn_overlap_mb_take1_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 13.35,
+      "active_frame_count": 80,
+      "first_active_frame": 14,
+      "last_active_frame": 122,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -60,
+          "take": 1,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--60-1.wav",
+          "source_file_id": "4_30_1--60-1_vyaw+0",
+          "crop_start_frame": 12,
+          "crop_end_frame": 84
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 60,
+          "take": 1,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-60-1.wav",
+          "source_file_id": "4_30_2-60-1_vyaw+0",
+          "crop_start_frame": 27,
+          "crop_end_frame": 144
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mb_take1_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mb_take1_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mb_take1_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 14.2,
+      "active_frame_count": 77,
+      "first_active_frame": 12,
+      "last_active_frame": 130,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -60,
+          "take": 1,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--60-1.wav",
+          "source_file_id": "4_30_1--60-1_vyaw+0",
+          "crop_start_frame": 12,
+          "crop_end_frame": 84
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 60,
+          "take": 1,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-60-1.wav",
+          "source_file_id": "4_30_2-60-1_vyaw+0",
+          "crop_start_frame": 27,
+          "crop_end_frame": 144
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mb_take1_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mb_take1_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mk_take1_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 8.7669,
+      "active_frame_count": 48,
+      "first_active_frame": 13,
+      "last_active_frame": 78,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -90,
+          "take": 1,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--90-1.wav",
+          "source_file_id": "4_30_1--90-1_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 72
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 30,
+          "take": 1,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-30-1.wav",
+          "source_file_id": "4_30_3-30-1_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 75
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mk_take1_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mk_take1_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mk_take1_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 9.4,
+      "active_frame_count": 47,
+      "first_active_frame": 11,
+      "last_active_frame": 82,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -90,
+          "take": 1,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--90-1.wav",
+          "source_file_id": "4_30_1--90-1_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 72
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 30,
+          "take": 1,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-30-1.wav",
+          "source_file_id": "4_30_3-30-1_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 75
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mk_take1_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mk_take1_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_bk_take1_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 11.45,
+      "active_frame_count": 62,
+      "first_active_frame": 14,
+      "last_active_frame": 103,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -120,
+          "take": 1,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--120-1.wav",
+          "source_file_id": "4_30_2--120-1_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 98
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 0,
+          "take": 1,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-0-1.wav",
+          "source_file_id": "4_30_3-0-1_vyaw+0",
+          "crop_start_frame": 11,
+          "crop_end_frame": 93
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_bk_take1_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_bk_take1_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_bk_take1_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 11.2,
+      "active_frame_count": 55,
+      "first_active_frame": 12,
+      "last_active_frame": 101,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -120,
+          "take": 1,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--120-1.wav",
+          "source_file_id": "4_30_2--120-1_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 98
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 0,
+          "take": 1,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-0-1.wav",
+          "source_file_id": "4_30_3-0-1_vyaw+0",
+          "crop_start_frame": 11,
+          "crop_end_frame": 93
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_bk_take1_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_bk_take1_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mb_take2_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 14.15,
+      "active_frame_count": 75,
+      "first_active_frame": 14,
+      "last_active_frame": 130,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -120,
+          "take": 2,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--120-2.wav",
+          "source_file_id": "4_30_1--120-2_vyaw+0",
+          "crop_start_frame": 4,
+          "crop_end_frame": 78
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 30,
+          "take": 2,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-30-2.wav",
+          "source_file_id": "4_30_2-30-2_vyaw+0",
+          "crop_start_frame": 5,
+          "crop_end_frame": 130
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mb_take2_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mb_take2_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mb_take2_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 15.0,
+      "active_frame_count": 72,
+      "first_active_frame": 12,
+      "last_active_frame": 138,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -120,
+          "take": 2,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--120-2.wav",
+          "source_file_id": "4_30_1--120-2_vyaw+0",
+          "crop_start_frame": 4,
+          "crop_end_frame": 78
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 30,
+          "take": 2,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-30-2.wav",
+          "source_file_id": "4_30_2-30-2_vyaw+0",
+          "crop_start_frame": 5,
+          "crop_end_frame": 130
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mb_take2_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mb_take2_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mk_take2_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 10.85,
+      "active_frame_count": 54,
+      "first_active_frame": 14,
+      "last_active_frame": 97,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -150,
+          "take": 2,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--150-2.wav",
+          "source_file_id": "4_30_1--150-2_vyaw+0",
+          "crop_start_frame": 11,
+          "crop_end_frame": 103
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 60,
+          "take": 2,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-60-2.wav",
+          "source_file_id": "4_30_3-60-2_vyaw+0",
+          "crop_start_frame": 16,
+          "crop_end_frame": 79
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mk_take2_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mk_take2_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mk_take2_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 10.6,
+      "active_frame_count": 57,
+      "first_active_frame": 12,
+      "last_active_frame": 95,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -150,
+          "take": 2,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--150-2.wav",
+          "source_file_id": "4_30_1--150-2_vyaw+0",
+          "crop_start_frame": 11,
+          "crop_end_frame": 103
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 60,
+          "take": 2,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-60-2.wav",
+          "source_file_id": "4_30_3-60-2_vyaw+0",
+          "crop_start_frame": 16,
+          "crop_end_frame": 79
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mk_take2_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mk_take2_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_bk_take2_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 12.05,
+      "active_frame_count": 60,
+      "first_active_frame": 14,
+      "last_active_frame": 109,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -30,
+          "take": 2,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--30-2.wav",
+          "source_file_id": "4_30_2--30-2_vyaw+0",
+          "crop_start_frame": 13,
+          "crop_end_frame": 117
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 90,
+          "take": 2,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-90-2.wav",
+          "source_file_id": "4_30_3-90-2_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 55
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_bk_take2_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_bk_take2_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_bk_take2_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 11.8,
+      "active_frame_count": 66,
+      "first_active_frame": 12,
+      "last_active_frame": 107,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -30,
+          "take": 2,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--30-2.wav",
+          "source_file_id": "4_30_2--30-2_vyaw+0",
+          "crop_start_frame": 13,
+          "crop_end_frame": 117
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 90,
+          "take": 2,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-90-2.wav",
+          "source_file_id": "4_30_3-90-2_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 55
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_bk_take2_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_bk_take2_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mb_take3_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 12.35,
+      "active_frame_count": 69,
+      "first_active_frame": 14,
+      "last_active_frame": 112,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 0,
+          "take": 3,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-0-3.wav",
+          "source_file_id": "4_30_1-0-3_vyaw+0",
+          "crop_start_frame": 15,
+          "crop_end_frame": 103
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 120,
+          "take": 3,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-120-3.wav",
+          "source_file_id": "4_30_2-120-3_vyaw+0",
+          "crop_start_frame": 7,
+          "crop_end_frame": 114
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mb_take3_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mb_take3_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mb_take3_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 13.2,
+      "active_frame_count": 78,
+      "first_active_frame": 12,
+      "last_active_frame": 120,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 0,
+          "take": 3,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-0-3.wav",
+          "source_file_id": "4_30_1-0-3_vyaw+0",
+          "crop_start_frame": 15,
+          "crop_end_frame": 103
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 120,
+          "take": 3,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-120-3.wav",
+          "source_file_id": "4_30_2-120-3_vyaw+0",
+          "crop_start_frame": 7,
+          "crop_end_frame": 114
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mb_take3_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mb_take3_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mk_take3_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 12.05,
+      "active_frame_count": 54,
+      "first_active_frame": 14,
+      "last_active_frame": 109,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 30,
+          "take": 3,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-30-3.wav",
+          "source_file_id": "4_30_1-30-3_vyaw+0",
+          "crop_start_frame": 10,
+          "crop_end_frame": 114
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 150,
+          "take": 3,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-150-3.wav",
+          "source_file_id": "4_30_3-150-3_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 67
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mk_take3_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mk_take3_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_mk_take3_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 11.8,
+      "active_frame_count": 66,
+      "first_active_frame": 12,
+      "last_active_frame": 107,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 30,
+          "take": 3,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-30-3.wav",
+          "source_file_id": "4_30_1-30-3_vyaw+0",
+          "crop_start_frame": 10,
+          "crop_end_frame": 114
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 150,
+          "take": 3,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-150-3.wav",
+          "source_file_id": "4_30_3-150-3_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 67
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_mk_take3_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_mk_take3_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_bk_take3_full_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 8.85,
+      "active_frame_count": 52,
+      "first_active_frame": 14,
+      "last_active_frame": 77,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 60,
+          "take": 3,
+          "start_sec": 1.0,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-60-3.wav",
+          "source_file_id": "4_30_2-60-3_vyaw+0",
+          "crop_start_frame": 9,
+          "crop_end_frame": 81
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 150,
+          "take": 3,
+          "start_sec": 1.0,
+          "gain_db": -3.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-150-3.wav",
+          "source_file_id": "4_30_3-150-3_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 67
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_bk_take3_full.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_bk_take3_full_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=full; component2_gain_db=-3.0"
+    },
+    {
+      "file_id": "task914_syn_overlap_bk_take3_partial_vyaw+0",
+      "scenario_type": "static_overlap",
+      "duration_sec": 8.6,
+      "active_frame_count": 49,
+      "first_active_frame": 12,
+      "last_active_frame": 75,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 60,
+          "take": 3,
+          "start_sec": 0.75,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-60-3.wav",
+          "source_file_id": "4_30_2-60-3_vyaw+0",
+          "crop_start_frame": 9,
+          "crop_end_frame": 81
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 150,
+          "take": 3,
+          "start_sec": 1.85,
+          "gain_db": -6.0,
+          "track": 1,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-150-3.wav",
+          "source_file_id": "4_30_3-150-3_vyaw+0",
+          "crop_start_frame": 6,
+          "crop_end_frame": 67
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_overlap_bk_take3_partial.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_overlap_bk_take3_partial_vyaw+0.csv",
+      "notes": "synthetic_overlap_from_real_static_single; onset=partial; component2_gain_db=-6.0"
+    },
+    {
+      "file_id": "task914_syn_moving_male_speech_take1_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 15.7,
+      "active_frame_count": 102,
+      "first_active_frame": 10,
+      "last_active_frame": 146,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -120,
+          "take": 1,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--120-1.wav",
+          "source_file_id": "4_30_1--120-1_vyaw+0",
+          "crop_start_frame": 2,
+          "crop_end_frame": 91
+        },
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 0,
+          "take": 1,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-0-1.wav",
+          "source_file_id": "4_30_1-0-1_vyaw+0",
+          "crop_start_frame": 3,
+          "crop_end_frame": 124
+        },
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 120,
+          "take": 1,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-120-1.wav",
+          "source_file_id": "4_30_1-120-1_vyaw+0",
+          "crop_start_frame": 26,
+          "crop_end_frame": 106
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_male_speech_take1.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_male_speech_take1_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_male_speech_take2_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 13.3,
+      "active_frame_count": 92,
+      "first_active_frame": 10,
+      "last_active_frame": 122,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 120,
+          "take": 2,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-120-2.wav",
+          "source_file_id": "4_30_1-120-2_vyaw+0",
+          "crop_start_frame": 20,
+          "crop_end_frame": 109
+        },
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 0,
+          "take": 2,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-0-2.wav",
+          "source_file_id": "4_30_1-0-2_vyaw+0",
+          "crop_start_frame": 28,
+          "crop_end_frame": 125
+        },
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -120,
+          "take": 2,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--120-2.wav",
+          "source_file_id": "4_30_1--120-2_vyaw+0",
+          "crop_start_frame": 4,
+          "crop_end_frame": 78
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_male_speech_take2.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_male_speech_take2_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_male_speech_take3_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 15.8,
+      "active_frame_count": 101,
+      "first_active_frame": 10,
+      "last_active_frame": 146,
+      "components": [
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": -90,
+          "take": 3,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1--90-3.wav",
+          "source_file_id": "4_30_1--90-3_vyaw+0",
+          "crop_start_frame": 9,
+          "crop_end_frame": 74
+        },
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 30,
+          "take": 3,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-30-3.wav",
+          "source_file_id": "4_30_1-30-3_vyaw+0",
+          "crop_start_frame": 10,
+          "crop_end_frame": 114
+        },
+        {
+          "class_code": "1",
+          "class_slug": "male_speech",
+          "angle_deg": 150,
+          "take": 3,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 1-150-3.wav",
+          "source_file_id": "4_30_1-150-3_vyaw+0",
+          "crop_start_frame": 24,
+          "crop_end_frame": 123
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_male_speech_take3.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_male_speech_take3_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_bell_take1_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 20.0,
+      "active_frame_count": 120,
+      "first_active_frame": 10,
+      "last_active_frame": 188,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -90,
+          "take": 1,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--90-1.wav",
+          "source_file_id": "4_30_2--90-1_vyaw+0",
+          "crop_start_frame": 10,
+          "crop_end_frame": 105
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 0,
+          "take": 1,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-0-1.wav",
+          "source_file_id": "4_30_2-0-1_vyaw+0",
+          "crop_start_frame": 47,
+          "crop_end_frame": 170
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 90,
+          "take": 1,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-90-1.wav",
+          "source_file_id": "4_30_2-90-1_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 141
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_bell_take1.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_bell_take1_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_bell_take2_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 17.0,
+      "active_frame_count": 126,
+      "first_active_frame": 10,
+      "last_active_frame": 159,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 90,
+          "take": 2,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-90-2.wav",
+          "source_file_id": "4_30_2-90-2_vyaw+0",
+          "crop_start_frame": 9,
+          "crop_end_frame": 94
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 0,
+          "take": 2,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-0-2.wav",
+          "source_file_id": "4_30_2-0-2_vyaw+0",
+          "crop_start_frame": 49,
+          "crop_end_frame": 183
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -90,
+          "take": 2,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--90-2.wav",
+          "source_file_id": "4_30_2--90-2_vyaw+0",
+          "crop_start_frame": 8,
+          "crop_end_frame": 119
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_bell_take2.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_bell_take2_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_bell_take3_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 16.0,
+      "active_frame_count": 99,
+      "first_active_frame": 10,
+      "last_active_frame": 148,
+      "components": [
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -150,
+          "take": 3,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--150-3.wav",
+          "source_file_id": "4_30_2--150-3_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 101
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": -30,
+          "take": 3,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2--30-3.wav",
+          "source_file_id": "4_30_2--30-3_vyaw+0",
+          "crop_start_frame": 12,
+          "crop_end_frame": 106
+        },
+        {
+          "class_code": "2",
+          "class_slug": "bell",
+          "angle_deg": 90,
+          "take": 3,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 2-90-3.wav",
+          "source_file_id": "4_30_2-90-3_vyaw+0",
+          "crop_start_frame": 7,
+          "crop_end_frame": 108
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_bell_take3.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_bell_take3_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_knock_take1_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 11.9,
+      "active_frame_count": 64,
+      "first_active_frame": 10,
+      "last_active_frame": 107,
+      "components": [
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": -150,
+          "take": 1,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3--150-1.wav",
+          "source_file_id": "4_30_3--150-1_vyaw+0",
+          "crop_start_frame": 1,
+          "crop_end_frame": 65
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 0,
+          "take": 1,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-0-1.wav",
+          "source_file_id": "4_30_3-0-1_vyaw+0",
+          "crop_start_frame": 11,
+          "crop_end_frame": 93
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 150,
+          "take": 1,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-150-1.wav",
+          "source_file_id": "4_30_3-150-1_vyaw+0",
+          "crop_start_frame": 0,
+          "crop_end_frame": 60
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_knock_take1.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_knock_take1_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_knock_take2_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 11.1,
+      "active_frame_count": 72,
+      "first_active_frame": 10,
+      "last_active_frame": 100,
+      "components": [
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 150,
+          "take": 2,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-150-2.wav",
+          "source_file_id": "4_30_3-150-2_vyaw+0",
+          "crop_start_frame": 10,
+          "crop_end_frame": 76
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 0,
+          "take": 2,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-0-2.wav",
+          "source_file_id": "4_30_3-0-2_vyaw+0",
+          "crop_start_frame": 8,
+          "crop_end_frame": 83
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": -150,
+          "take": 2,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3--150-2.wav",
+          "source_file_id": "4_30_3--150-2_vyaw+0",
+          "crop_start_frame": 19,
+          "crop_end_frame": 66
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_knock_take2.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_knock_take2_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    },
+    {
+      "file_id": "task914_syn_moving_knock_take3_vyaw+0",
+      "scenario_type": "moving_single",
+      "duration_sec": 11.6,
+      "active_frame_count": 67,
+      "first_active_frame": 10,
+      "last_active_frame": 104,
+      "components": [
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": -120,
+          "take": 3,
+          "start_sec": 0.65,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3--120-3.wav",
+          "source_file_id": "4_30_3--120-3_vyaw+0",
+          "crop_start_frame": 3,
+          "crop_end_frame": 55
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 30,
+          "take": 3,
+          "start_sec": 2.95,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-30-3.wav",
+          "source_file_id": "4_30_3-30-3_vyaw+0",
+          "crop_start_frame": 5,
+          "crop_end_frame": 63
+        },
+        {
+          "class_code": "3",
+          "class_slug": "knock",
+          "angle_deg": 120,
+          "take": 3,
+          "start_sec": 5.25,
+          "gain_db": 0.0,
+          "track": 0,
+          "source_wav": "today_offline_20260429/inputs/4:30/4:30 3-120-3.wav",
+          "source_file_id": "4_30_3-120-3_vyaw+0",
+          "crop_start_frame": 7,
+          "crop_end_frame": 64
+        }
+      ],
+      "wav": "today_offline_20260429/inputs/task914_synthetic_mixtures/task914_syn_moving_knock_take3.wav",
+      "metadata_csv": "today_offline_20260429/metadata/task914_synthetic_mixtures/metadata_csv/task914_syn_moving_knock_take3_vyaw+0.csv",
+      "notes": "synthetic_moving_single_from_real_static_single; discrete angle sequence, not continuous physical motion"
+    }
+  ]
+}

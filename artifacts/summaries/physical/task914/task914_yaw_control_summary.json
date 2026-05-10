@@ -1,0 +1,127 @@
+{
+  "n_source_files": 27,
+  "n_yaw_rows": 189,
+  "policy_summary": {
+    "mean_yaw0_loss": 57.12174964024769,
+    "mean_oracle_loss": 53.98676948492081,
+    "mean_oracle_gain": 3.1349801553268666,
+    "mean_heuristic_loss": 57.41485041851758,
+    "mean_heuristic_gain": -0.2931007782699019,
+    "oracle_improved_rate": 0.8518518518518519,
+    "heuristic_improved_rate": 0.3333333333333333
+  },
+  "fixed_yaw_summary": [
+    {
+      "yaw_deg": -90.0,
+      "n_files": 27,
+      "mean_control_loss": 58.25984045410092,
+      "mean_active_f1": 0.7286143450235264,
+      "mean_doa_mae_on_tp": 41.97670115551249
+    },
+    {
+      "yaw_deg": -60.0,
+      "n_files": 27,
+      "mean_control_loss": 58.02467578141474,
+      "mean_active_f1": 0.7283595897276561,
+      "mean_doa_mae_on_tp": 41.7262511650741
+    },
+    {
+      "yaw_deg": -30.0,
+      "n_files": 27,
+      "mean_control_loss": 57.38334204600906,
+      "mean_active_f1": 0.7323376506889372,
+      "mean_doa_mae_on_tp": 41.323601087345295
+    },
+    {
+      "yaw_deg": 0.0,
+      "n_files": 27,
+      "mean_control_loss": 57.12174964024769,
+      "mean_active_f1": 0.7353466436755538,
+      "mean_doa_mae_on_tp": 41.24254826078092
+    },
+    {
+      "yaw_deg": 30.0,
+      "n_files": 27,
+      "mean_control_loss": 57.858203164733744,
+      "mean_active_f1": 0.7292781733449982,
+      "mean_doa_mae_on_tp": 41.61489356543365
+    },
+    {
+      "yaw_deg": 60.0,
+      "n_files": 27,
+      "mean_control_loss": 57.797436126821175,
+      "mean_active_f1": 0.7286902937718347,
+      "mean_doa_mae_on_tp": 41.51885375313126
+    },
+    {
+      "yaw_deg": 90.0,
+      "n_files": 27,
+      "mean_control_loss": 58.323438080909995,
+      "mean_active_f1": 0.7300692890616636,
+      "mean_doa_mae_on_tp": 42.12759542460981
+    }
+  ],
+  "scenario_summary": [
+    {
+      "scenario_type": "moving_single",
+      "n_files": 9,
+      "mean_yaw0_loss": 60.418812316913176,
+      "mean_oracle_loss": 58.52908566611417,
+      "mean_oracle_gain": 1.8897266507990171,
+      "mean_heuristic_loss": 61.407430951498846,
+      "mean_heuristic_gain": -0.9886186345856669,
+      "oracle_improved_rate": 1.0,
+      "heuristic_improved_rate": 0.2222222222222222
+    },
+    {
+      "scenario_type": "static_overlap",
+      "n_files": 18,
+      "mean_yaw0_loss": 55.47321830191493,
+      "mean_oracle_loss": 51.71561139432414,
+      "mean_oracle_gain": 3.757606907590791,
+      "mean_heuristic_loss": 55.418560152026956,
+      "mean_heuristic_gain": 0.054658149887980616,
+      "oracle_improved_rate": 0.7777777777777778,
+      "heuristic_improved_rate": 0.3888888888888889
+    }
+  ],
+  "config": {
+    "manifest": "today_offline_20260429/metadata/task914_synthetic_mixtures/synthetic_eval_manifest.csv",
+    "output_root": "physical_seld_results_runs_914/synthetic_mixture_yaw_eval",
+    "work_root": "today_offline_20260429/work/task914_synthetic_mixture_yaw_eval",
+    "sed_root": "physical_seld_results_runs_909/430_yaw_augmented_sed_gate",
+    "doa_root": "physical_seld_results_runs_909/430_yaw_augmented_doa",
+    "source_wts": "/home/hdavidkim/Audio/ATI_Online_EXP/physical_seld_results_cache_adaptive/seld_feat_label/foa_wts",
+    "channel_order": "ambix",
+    "target_sample_rate": 24000,
+    "rotation_sign": 1.0,
+    "yaw_candidates": "-90,-60,-30,0,30,60,90",
+    "eval_takes": "1,2,3",
+    "scenario_filter": "all",
+    "min_sed_score": 0.0,
+    "batch_size": 512,
+    "miss_penalty_deg": 60.0,
+    "clean": true,
+    "device": "cpu"
+  },
+  "yaw_candidates": [
+    -90.0,
+    -60.0,
+    -30.0,
+    0.0,
+    30.0,
+    60.0,
+    90.0
+  ],
+  "outputs": {
+    "yaw_sweep_rows": "physical_seld_results_runs_914/synthetic_mixture_yaw_eval/yaw_sweep_rows.csv",
+    "control_file_summary": "physical_seld_results_runs_914/synthetic_mixture_yaw_eval/control_file_summary.csv",
+    "prepared_yaw_manifest": "physical_seld_results_runs_914/synthetic_mixture_yaw_eval/prepared_yaw_manifest.csv"
+  },
+  "notes": [
+    "control_loss = DOA_MAE_on_true-positive_events + miss_penalty_deg * (1 - active_F1). Lower is better.",
+    "oracle chooses the best virtual yaw per file using ground-truth labels.",
+    "heuristic chooses the yaw candidate closest to centering the yaw0 mean predicted azimuth.",
+    "Overlap scenes are stress tests because the current local two-stage model predicts one active class per frame."
+  ]
+}
